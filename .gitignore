@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.env
+.env.*
+data/
+checkpoints/
+tmp/
+*.pt
+*.pth
+*.npy
+*.npz
+*.log
+# Locally regenerated artifacts
+outputs/*_recomputed/
+*.zip
+
+downloads/
+verification/
+outputs/*_retrained/
+
+# Video predictions and frame caches
+outputs/video_*/

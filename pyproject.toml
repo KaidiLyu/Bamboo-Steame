@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conformal-image-explainers"
+version = "0.1.0"
+description = "Independent reproduction of Learning Conformal Explainers for Image Classifiers"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "scikit-image>=0.21",
+]
+
+[project.optional-dependencies]
+torch = ["torch>=2.1", "torchvision>=0.16"]
+explainers = ["torch>=2.1", "torchvision>=0.16", "captum>=0.8", "scikit-learn>=1.5"]
+
+# Empty compatibility extra for the original model bundle install command.
+plots = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
