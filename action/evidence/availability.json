@@ -1,0 +1,9 @@
+{
+  "expected": 500,
+  "found": 0,
+  "missing": 500,
+  "pilot_found": 0,
+  "weight_verified": false,
+  "device": "cpu",
+  "ffmpeg_available": true
+}

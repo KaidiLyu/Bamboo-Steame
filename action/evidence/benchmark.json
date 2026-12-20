@@ -1,0 +1,24 @@
+{
+  "mode": "Random initialization. Architecture, timing and gradient check only. No SSv2 inference.",
+  "params": 86361006,
+  "threads": 6,
+  "device": "cpu",
+  "arch": "arm64",
+  "torch": "2.15.0",
+  "input": [
+    16,
+    3,
+    224,
+    224
+  ],
+  "weights_shape": [
+    8,
+    7,
+    7
+  ],
+  "peak_rss_mib": 1265.359375,
+  "attribution_s": 0.7582657081075013,
+  "forward_s": 0.29279308340046556,
+  "masked_forwards": 5,
+  "full_input_matches": true
+}
